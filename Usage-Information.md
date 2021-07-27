@@ -1,5 +1,3 @@
-# Usage Info
-
 ### Set-up
 * Clone the repo
 * Copy "CREDITS" folder to your project folder
