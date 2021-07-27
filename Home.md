@@ -6,6 +6,6 @@ AG Credits is an easy to use Credits screen. It's completely free to use.
 
 ***
 
-**For Usage info** [_click here_](#).
+**For Usage info** [_click here_](https://github.com/Draconis-25/AG-Credits/wiki/Usage-Information).
 
 **For lisence info** [_click here_](#).
